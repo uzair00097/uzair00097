@@ -23,7 +23,7 @@ Full Stack Web Developer | Agentic AI Engineer | Forward Deployed Engineer
 
 ## 📫 Reach me
 - GitHub: [@uzair00097](https://github.com/uzair00097)
-- LinkedIn: linkedin.com/in/muhammad-uzair-a94833289
+- LinkedIn: [www.linkedin.com/in/muhammad-uzair-a94833289](https://www.linkedin.com/in/muhammad-uzair-a94833289)
 
 ---
 ⭐️ Open to full stack & agentic AI opportunities## Hi there 👋
